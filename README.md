@@ -59,6 +59,7 @@
 - **[Lexica](https://lexica.art)** - Stable Diffusion搜索引擎和生成器
 - **[SeaArt](https://seaart.ai)** - 免费的AI艺术创作平台
 - **[Tensor Art](https://tensor.art)** - 专业AI图像生成社区
+- **[Nor Canvas](https://norcanvas.com/)** - 托管的 AI 无限画布工作台，可生成并组合图片与短视频
 
 ## ✍️ AI 写作助手
 
