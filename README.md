@@ -159,6 +159,7 @@
 ## 📚 相关资源
 
 - **[AI工具导航站](https://www.facefatloss.com/)** - 更多AI工具发现和深度评测
+- **[Botstest](https://botstest.com/)** - 机器人与具身智能资源导航，提供型号资料、开发工具、数据集及学习路线。`具身智能`
 - **[AI行业报告](https://www.facefatloss.com/)** - 最新AI技术趋势分析
 - **[面部美容专题](https://www.facefatloss.com/)** - 专业面部分析和美容指南
 - **[开发者工具集](https://github.com/awesome-lists)** - 更多awesome系列资源
