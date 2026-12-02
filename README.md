@@ -86,6 +86,8 @@
 - **[Fliki](https://fliki.ai)** - AI文本转视频和语音合成
 - **[Descript](https://descript.com)** - AI视频编辑和转录工具
 
+
+- **[ViralForge](https://github.com/fendouai/ViralForge)** - 开源视频工作流工具，通过 CLI、MCP 分析本地视频结构并导出可编辑 VFML 项目。
 ## 🎵 AI 音频生成
 
 - **[Suno](https://suno.ai)** - AI音乐创作平台
