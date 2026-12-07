@@ -144,6 +144,7 @@
 - **[Replit Ghostwriter](https://replit.com/ghostwriter)** - AI编程助手
 - **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer)** - AWS的AI代码生成器
 - **[OpenAI Codex](https://openai.com/codex)** - OpenAI的代码生成模型
+- **[北洛API](https://beiluoxi.xyz/)** `按量付费` `模型 API` - 通过兼容 OpenAI 的接口调用多家文本和图像模型
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** - AI代码搜索和生成
 - **[DeepCode](https://deepcode.ai)** - AI代码审查工具
 
