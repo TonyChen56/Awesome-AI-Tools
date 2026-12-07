@@ -89,6 +89,8 @@
 - **[Boomy](https://boomy.com)** `Free` `Easy Music Creation` - Simple and easy AI music creation
 - **[Speechify](https://speechify.com)** `Freemium` `Text-to-Speech` - AI text-to-speech tool
 - **[Resemble AI](https://resemble.ai)** `Paid` `Voice Cloning` - Custom AI voice cloning
+- **[Name in Tune](https://nameintune.com/)** - Personalized English song gifts with editable lyrics, paid MP3/WAV recordings, and a private gift page.
+
 
 ## 💼 AI Office Productivity
 

@@ -96,6 +96,8 @@
 - **[Boomy](https://boomy.com)** - 简单易用的AI音乐创作
 - **[Speechify](https://speechify.com)** - AI文本转语音工具
 - **[Resemble AI](https://resemble.ai)** - 定制AI语音克隆
+- **[Name in Tune](https://nameintune.com/)** - 个性化英文歌曲礼物，歌词可编辑，完整录音按次付费并附私密礼物页
+
 
 ## 💼 AI 办公效率
 
