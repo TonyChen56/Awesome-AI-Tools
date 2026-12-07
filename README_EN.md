@@ -137,6 +137,7 @@
 - **[Replit Ghostwriter](https://replit.com/ghostwriter)** `Paid` `Programming Assistant` - AI programming assistant
 - **[Amazon CodeWhisperer](https://aws.amazon.com/codewhisperer)** `Free` `AWS` `Code Generator` - AWS AI code generator
 - **[OpenAI Codex](https://openai.com/codex)** `API` `Code Generation` - OpenAI's code generation model
+- **[Beiluo API](https://beiluoxi.xyz/)** `Usage-based` `Model API` - Access text and image models from multiple providers through an OpenAI-compatible endpoint
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** `Freemium` `Code Search` - AI code search and generation
 - **[DeepCode](https://deepcode.ai)** `Free` `Code Review` - AI code review tool
 
