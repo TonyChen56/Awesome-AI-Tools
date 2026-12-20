@@ -104,6 +104,7 @@
 - **[Beautiful.ai](https://beautiful.ai)** - 智能PPT设计工具
 - **[Tome](https://tome.app)** - AI故事叙述和演示工具
 - **[Otter.ai](https://otter.ai)** - AI会议转录和笔记
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - **[Calendly](https://calendly.com)** - 智能日程安排助手
 - **[Zapier](https://zapier.com)** - AI工作流自动化平台
 - **[Monday.com](https://monday.com)** - AI项目管理工具
