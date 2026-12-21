@@ -139,6 +139,7 @@
 - **[OpenAI Codex](https://openai.com/codex)** `API` `Code Generation` - OpenAI's code generation model
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** `Freemium` `Code Search` - AI code search and generation
 - **[DeepCode](https://deepcode.ai)** `Free` `Code Review` - AI code review tool
+- **[AI Panel](https://github.com/ai-dashboad/ai-panel)** `Open Source` `Self-hosted` `AI API Gateway` - MIT-licensed Go and React self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, and prepaid usage billing
 
 ---
 
