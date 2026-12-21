@@ -146,6 +146,7 @@
 - **[OpenAI Codex](https://openai.com/codex)** - OpenAI的代码生成模型
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** - AI代码搜索和生成
 - **[DeepCode](https://deepcode.ai)** - AI代码审查工具
+- **[AI Panel](https://github.com/ai-dashboad/ai-panel)** `开源` `自托管` `AI API 网关` - 开源自托管 AI API 网关 / Token 中转站系统，兼容 OpenAI 与 Anthropic，支持多上游密钥池与自动故障转移
 
 ---
 
