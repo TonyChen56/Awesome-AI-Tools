@@ -85,6 +85,7 @@
 - **[Pictory](https://pictory.ai)** - 文本转视频AI工具
 - **[Fliki](https://fliki.ai)** - AI文本转视频和语音合成
 - **[Descript](https://descript.com)** - AI视频编辑和转录工具
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** `MIT 连接器` `按量计费` - 将简报做成带旁白和字幕的视频草稿，按原任务 ID 查回成片
 
 ## 🎵 AI 音频生成
 

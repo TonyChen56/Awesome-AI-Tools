@@ -78,6 +78,7 @@
 - **[Pictory](https://pictory.ai)** `Paid` `Text-to-Video` - Text-to-video AI tool
 - **[Fliki](https://fliki.ai)** `Freemium` `Text-to-Video` `Voice Synthesis` - AI text-to-video and voice synthesis
 - **[Descript](https://descript.com)** `Freemium` `Video Editing` `Transcription` - AI video editing and transcription tool
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** `MIT connector` `Usage-billed API` - Turn a brief into a narrated, captioned video draft and retrieve it by the original task ID
 
 ## 🎵 AI Audio Generation
 
