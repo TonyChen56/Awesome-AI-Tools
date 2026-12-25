@@ -64,6 +64,7 @@
 
 - **[ChatGPT](https://chat.openai.com)** 🔥🔥🔥 `免费` `付费版` `对话式` - OpenAI的对话式AI助手
 - **[Claude](https://claude.ai)** 🔥🔥🔥 `免费` `付费版` `长文本` - Anthropic的AI助手，擅长长文本处理
+- [Seb AI](https://sebaioffical.lovable.app) `免费` - Free AI chat, no sign-up, models S1 Mini/S1/S1 Pro/S2/Coder/S3 free, S4/S4.1 premium
 - **[Jasper](https://jasper.ai)** 🔥🔥 `付费` `营销写作` `专业级` - 专业的AI营销写作工具
 - **[Copy.ai](https://copy.ai)** - AI文案生成平台
 - **[Writesonic](https://writesonic.com)** - 多功能AI写作助手
