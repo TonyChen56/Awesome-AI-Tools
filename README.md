@@ -121,6 +121,7 @@
 - **[Elicit](https://elicit.org)** - AI研究助手
 - **[Semantic Scholar](https://semanticscholar.org)** - AI驱动的学术搜索
 - **[Connected Papers](https://connectedpapers.com)** - AI论文关系图谱
+- **[IPtorch](https://iptorch.com/)** - Mechanical patent prior-art search, element-by-element claim charts, and free remote MCP connector (US 1976+ and EP 1978+)
 
 ## 🏥 AI 健康美容
 
