@@ -146,6 +146,7 @@
 - **[OpenAI Codex](https://openai.com/codex)** - OpenAI的代码生成模型
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** - AI代码搜索和生成
 - **[DeepCode](https://deepcode.ai)** - AI代码审查工具
+- **[claude-kk](https://github.com/kk43994/claude-kk)** `开源` `桌面客户端` - 一键装好并配置 Claude Code 环境的桌面客户端，登录即可开始使用
 
 ---
 
