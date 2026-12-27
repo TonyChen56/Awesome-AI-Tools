@@ -110,6 +110,7 @@
 - **[Clickup](https://clickup.com)** - 集成AI功能的生产力平台
 - **[Superhuman](https://superhuman.com)** - AI邮件管理工具
 - **[Crystal](https://crystalknows.com)** - AI个性分析和沟通助手
+- **[数卡星球 Shuka Planet](https://shukaplanet.com)** - AI订阅价格对比与成本计算工具（ChatGPT Plus/Claude/Gemini等），免费JSON API与计算器，无需注册
 
 ## 🔍 AI 搜索分析
 
