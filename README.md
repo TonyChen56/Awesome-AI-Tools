@@ -85,6 +85,7 @@
 - **[Pictory](https://pictory.ai)** - 文本转视频AI工具
 - **[Fliki](https://fliki.ai)** - AI文本转视频和语音合成
 - **[Descript](https://descript.com)** - AI视频编辑和转录工具
+- **[LobbyClip](https://www.lobbyclip.com/)** `付费` `双图转视频` - 将两张照片制作成朋友、情侣或宠物的双人短视频，按次付费并提供有条件的有限试用。
 
 ## 🎵 AI 音频生成
 
