@@ -139,6 +139,7 @@
 - **[OpenAI Codex](https://openai.com/codex)** `API` `Code Generation` - OpenAI's code generation model
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** `Freemium` `Code Search` - AI code search and generation
 - **[DeepCode](https://deepcode.ai)** `Free` `Code Review` - AI code review tool
+- **[claude-kk](https://github.com/kk43994/claude-kk)** `Open Source` `Desktop Client` - Desktop client that installs and configures a Claude Code environment in one click, so users can sign in and start building
 
 ---
 
