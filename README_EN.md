@@ -78,6 +78,7 @@
 - **[Pictory](https://pictory.ai)** `Paid` `Text-to-Video` - Text-to-video AI tool
 - **[Fliki](https://fliki.ai)** `Freemium` `Text-to-Video` `Voice Synthesis` - AI text-to-video and voice synthesis
 - **[Descript](https://descript.com)** `Freemium` `Video Editing` `Transcription` - AI video editing and transcription tool
+- **[LobbyClip](https://www.lobbyclip.com/)** `Paid` `Photo-to-Video` - Turns two photos into short duo videos for friends, couples or pets; limited conditional trial.
 
 ## 🎵 AI Audio Generation
 
