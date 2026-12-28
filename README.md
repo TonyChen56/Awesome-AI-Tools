@@ -66,6 +66,7 @@
 - **[Claude](https://claude.ai)** 🔥🔥🔥 `免费` `付费版` `长文本` - Anthropic的AI助手，擅长长文本处理
 - **[Jasper](https://jasper.ai)** 🔥🔥 `付费` `营销写作` `专业级` - 专业的AI营销写作工具
 - **[Copy.ai](https://copy.ai)** - AI文案生成平台
+- **[Sofia](https://www.sofia-post.com/en)** `免费增值` `社交文案` - 根据 WhatsApp 照片起草社交媒体文案，支持编辑和定时发布
 - **[Writesonic](https://writesonic.com)** - 多功能AI写作助手
 - **[Rytr](https://rytr.me)** - 经济实惠的AI写作工具
 - **[Grammarly](https://grammarly.com)** - AI语法检查和写作优化
