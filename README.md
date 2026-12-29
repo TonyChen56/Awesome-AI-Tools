@@ -146,6 +146,7 @@
 - **[OpenAI Codex](https://openai.com/codex)** - OpenAI的代码生成模型
 - **[Sourcegraph Cody](https://sourcegraph.com/cody)** - AI代码搜索和生成
 - **[DeepCode](https://deepcode.ai)** - AI代码审查工具
+- **[DSH Explore](https://dshapp.ai/)** - 在 DeepSeek Harness 中查找和试玩交互作品，从支持改编的案例生成带出处的提示词草稿。
 
 ---
 
